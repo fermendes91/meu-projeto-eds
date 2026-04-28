@@ -1,0 +1,4 @@
+mountpoints:
+  /:
+    url: hhttps://drive.google.com/drive/folders/1z7o4ty8nM_4lZmPQQPCk7ki2xXtHBPfI?hl=pt-br
+    type: google
